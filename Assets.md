@@ -7,11 +7,11 @@ A wide variety of assets must be utilised to make a working game, in battleships
 ## Asset List
 ###Sounds
 * Miss
-This sound effect plays when a player takes his turn but is unsuccessful in hitting any of the opposing player's ships. i.e. a miss.
+This sound effect plays when a player takes his turn but is unsuccessful in hitting any of the opposing player's ships. i.e. a miss.<br/>
 **Resource Filename:** miss.wav
 
 * Hit
-This sound effect plays when a player takes his turn and is successful in hitting any of the opposing player's ships. i.e. a hit
+This sound effect plays when a player takes his turn and is successful in hitting any of the opposing player's ships. i.e. a hit<br/>
 **Resource Filename:** hit.wav
 
 ###Music
