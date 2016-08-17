@@ -1,1 +1,1 @@
-# Battle-Ships Wiki!
+# Battle-Ships Wiki
