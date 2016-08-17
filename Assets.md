@@ -36,5 +36,5 @@ This is the image used to display the 10x10 grid alphanumerically labeled along 
 * Battleships
 These are the images used to display the 5 battleships that each player will have on their grid. These ships are: Aircraft Carrier, Battleship, Cruiser, Destroyer, Submarine.<br/>
 **Resource Filename:** aircraft_carrier.png, battleship.png, cruiser.png, destroy.png, submarine.png
-!(images/battleships.png)
+(images/battleships.png)
 
