@@ -12,4 +12,4 @@ The development team for the Battleships game consists of the following members:
 * Sean Nelson (7682840) https://github.com/7682840
 
 
-Please note that this game shares no alliation with any licensed Battleship game and is not being created for monetization purposes. This is purely being developed to demonstrate software development skills in order to complete tertiary education studies.
+_Please note that this game shares no afilliation with any licensed Battleship game and is not being created for monetization purposes. This is purely being developed to demonstrate software development skills in order to complete tertiary education studies._
