@@ -31,8 +31,10 @@ Images used in the menu such as play, exit etc.<br/>
 * Grid
 This is the image used to display the 10x10 grid alphanumerically labeled along the axis on which the game is played.<br/>
 **Resource Filename:** battleships_board.png
+![Battleships Game Board Grid](images/battleships_board.png)
 
 * Battleships
 These are the images used to display the 5 battleships that each player will have on their grid. These ships are: Aircraft Carrier, Battleship, Cruiser, Destroyer, Submarine.<br/>
 **Resource Filename:** aircraft_carrier.png, battleship.png, cruiser.png, destroy.png, submarine.png
+![Battleships Ship Images](images/battleships.png)
 
