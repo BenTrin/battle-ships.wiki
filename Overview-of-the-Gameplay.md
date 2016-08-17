@@ -1,4 +1,1 @@
-# Overview of the Gameplay
-
-Different variations of the game exist and while each may contain their own narrative, inherently there isn't one, nor is there a consistant visual style throughout the numerous variations. However, all video game iterations use a similar audio style of realistic naval combat sounds including rocket fire, water splashes to indicate misses and explosions to indicate a hit. 
-
+Built for mobile devices, Battle-Ships will feature a simple, almost cartoony visual style paired with semi-realistic audio sound effects including water splashes, rocket ignition/launching and explosions.
