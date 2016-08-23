@@ -6,35 +6,35 @@ A wide variety of assets must be utilised to make a working game, in battleships
 
 ## Asset List
 ###Sounds
-* Miss<br/>
+* **Miss<br/>**
 This sound effect plays when a player takes his turn but is unsuccessful in hitting any of the opposing player's ships. i.e. a miss.<br/>
-**Resource Filename:** miss.wav
+_**Resource Filename:** miss.wav_
 
-* Hit<br/>
+* **Hit<br/>**
 This sound effect plays when a player takes his turn and is successful in hitting any of the opposing player's ships. i.e. a hit<br/>
-**Resource Filename:** hit.wav
+_**Resource Filename:** hit.wav_
 
 ###Music
-* Menu Music<br/>
+* **Menu Music<br/>**
 This is background music played when the player is in the main menu.<br/>
-**Resource Filename:** menu_music.mp3
+_**Resource Filename:** menu_music.mp3_
 
-* Game Music<br/>
+* **Game Music<br/>**
 This is music played when the player is playing the game.<br/>
-**Resource Filename:** game_music.mp3
+_**Resource Filename:** game_music.mp3_
 
 ###Sprites and Images
-* Menu Images<br/>
+* **Menu Images<br/>**
 Images used in the menu such as play, exit etc.<br/>
-**Resource Filename:** menu.png
+_**Resource Filename:** menu.png_
 
-* Grid<br/>
+* **Grid<br/>**
 This is the image used to display the 10x10 grid alphanumerically labeled along the axis on which the game is played.<br/>
-**Resource Filename:** battleships_board.png
+_**Resource Filename:** battleships_board.png_
 ![Battleships Game Board Grid](images/battleships_board.png)
 
-* Battleships<br/>
+* **Battleships<br/>**
 These are the images used to display the 5 battleships that each player will have on their grid. These ships are: Aircraft Carrier, Battleship, Cruiser, Destroyer, Submarine.<br/>
-**Resource Filename:** aircraft_carrier.png, battleship.png, cruiser.png, destroy.png, submarine.png
+_**Resource Filename:** aircraft_carrier.png, battleship.png, cruiser.png, destroy.png, submarine.png_
 ![Battleships Ship Images](images/battleships.png)
 
