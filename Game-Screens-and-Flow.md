@@ -1,7 +1,7 @@
 # Game Screens and Flow
 ## Splash Screen
 Upon starting the game, the player will be greeted by the splash screen which could possibly include some animation/sound or just a still graphic based on the following outline:
-![Battleships Splash Screen](images/splash.png)
+![Battleships Splash Screen](images/splash.png | width=100)
 
 ## Title Screen
 After the splash screen has remained for a predetermined amount of time, the player will be greeted by the title menu containing a title and various buttons leading them to different screens such as: Play, Settings, High Scores and Quit.
