@@ -1,7 +1,7 @@
 # Game Screens and Flow
 ## Splash Screen
 Upon starting the game, the player will be greeted by the splash screen which could possibly include some animation/sound or just a still graphic based on the following outline:
-<img src="images/splash.png" width="100px" height="100px"/>
+<img src="images/splash.png" width="300px"/>
 ![Battleships Splash Screen](images/splash.png)
 
 ## Title Screen
