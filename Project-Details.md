@@ -1,4 +1,4 @@
-## Project Details
+## Overview
 The project requires an overhaul of a Battleship program written in VB.Net
 
 **Tasks**
