@@ -1,0 +1,14 @@
+## Project Details
+The project requires an overhaul of a Battleship program written in VB.Net
+
+**Tasks**
+* Test the current program
+* Find any issues or bugs
+* Covert the code from VB to C#
+* Document the state of the current code base
+* Come up with a clear plan  on what needs to be done to get it working
+
+**Resources**   
+[Slack](https://swindp1.slack.com/messages/justice-league/)  
+[Trello](https://trello.com/b/pcl4qvBK/lab1-team1)  
+[Toggl](https://www.toggl.com/app/projects/1620819/)  
