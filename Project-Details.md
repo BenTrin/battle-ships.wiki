@@ -8,10 +8,6 @@ The project requires an overhaul of a Battleship program written in VB.Net
 * Document the state of the current code base
 * Come up with a clear plan  on what needs to be done to get it working
 
-**Functional Issues**
-* Placing ships on the board (Appears to place them too low, relative to where you click)
-*Buttons to move ships when placing them
-
 **Things that work**
 * Program quit
 * Viewing high scores
