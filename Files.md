@@ -3,7 +3,7 @@
 controls the player actions during ship deployment  
 **DiscoveryController**  
 handles the battle phase  
-**EndingGameController** 
+**EndingGameController**  
 responsible for managing the interactions at the end of a game   
 **GameController**  
 responsible for controlling the game, managing user input and displaying the current state of the game  
@@ -50,5 +50,5 @@ all the details of a ship
 the names of all ships in the game  
 **Tile**  
 title knows its location of the grid, if it is a ship and it has been shot before.  
-**TileView**
+**TileView**  
 the values that are visable for a given tile  
