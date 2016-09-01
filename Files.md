@@ -59,5 +59,6 @@ the values that are visable for a given tile
 **Resources\images**
 - fdFile.png
 - fdFolder.png
+
 **Resources\fonts**
 - maven_pro_regular.ttf
