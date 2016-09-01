@@ -62,3 +62,6 @@ the values that are visable for a given tile
 
 **Resources\fonts**
 - maven_pro_regular.ttf
+
+# Existing TODO, BUG or FIXME comments
+After analysing the existing codebase thoroughly, no obvious TODO, FIXME or BUG comments can be found.
