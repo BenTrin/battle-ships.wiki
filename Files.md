@@ -1,3 +1,4 @@
+# Outline of current files
 ## src
 **DeploymentController**  
 controls the player actions during ship deployment  
@@ -52,3 +53,11 @@ the names of all ships in the game
 title knows its location of the grid, if it is a ship and it has been shot before.  
 **TileView**  
 the values that are visable for a given tile  
+
+# Unused files
+## Any files that appear to be unused will be listed below
+**Resources\images**
+- fdFile.png
+- fdFolder.png
+**Resources\fonts**
+- maven_pro_regular.ttf
