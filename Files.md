@@ -2,35 +2,50 @@
 ## src
 **DeploymentController**  
 controls the player actions during ship deployment  
+fully documented
 **DiscoveryController**  
 handles the battle phase  
+fully documented
 **EndingGameController**  
 responsible for managing the interactions at the end of a game   
+fully documented
 **GameController**  
 responsible for controlling the game, managing user input and displaying the current state of the game  
+missing player hit and player miss documentation
 **GameLogic**  
 main game loop  
+fully documented
 **GameResources**  
 loads resources so they are available when required  
+missing font, load sounds, load music, show loading screen, play swingame intro, show message, end loading screen, new resources and free resources documentation.
 **GameState**  
 controls the actions and view displayed to the player  
+fully documented
 **HighScoreController**  
 controls displaying and collecting high score data  
+missing clear scores and text read as ascii documentation
 **MenuController**  
 handles the drawing and user interactions from the menus in the game (main menu, game menu, settings menu)  
+Fully documented
 **UtilityFunctions**  
-utility methods for drawing aand interacting with the mouse  
+utility methods for drawing aand interacting with the mouse 
+missing add explosions, add splash and all animation documentation
 ### Model
 **AIHardPlayer**  
-ai for hard player  
+ai for hard player
+fully documented  
 **AIMediumPlayer**  
 ai for medium player  
+fully documented
 **AIOption**  
 the different ai levels  
+fully documented
 **AIPlayer**  
 ai for easy player  
+fully documented
 **AttackResult**  
 gives the result after a shot has been made   
+fully documented
 **BattleShipsGame**  
 controls adding people to the game, making sure both players ships are deployed before starting. Controls each players turns and will check if a players ships are all destroyed.  
 **Direction**  
