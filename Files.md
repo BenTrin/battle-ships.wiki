@@ -3,6 +3,7 @@
 **DeploymentController**  
 controls the player actions during ship deployment  
 fully documented
+
 **DiscoveryController**  
 handles the battle phase  
 fully documented
