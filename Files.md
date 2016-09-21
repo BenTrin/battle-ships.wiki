@@ -14,14 +14,16 @@ fully documented
 
 **GameController**  
 responsible for controlling the game, managing user input and displaying the current state of the game  
-missing player hit and player miss documentation
+fully documented
 
 **GameLogic**  
 main game loop  
 fully documented
+
 **GameResources**  
 loads resources so they are available when required  
 missing font, load sounds, load music, show loading screen, play swingame intro, show message, end loading screen, new resources and free resources documentation.
+
 **GameState**  
 controls the actions and view displayed to the player  
 fully documented
