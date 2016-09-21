@@ -7,12 +7,15 @@ fully documented
 **DiscoveryController**  
 handles the battle phase  
 fully documented
+
 **EndingGameController**  
 responsible for managing the interactions at the end of a game   
 fully documented
+
 **GameController**  
 responsible for controlling the game, managing user input and displaying the current state of the game  
 missing player hit and player miss documentation
+
 **GameLogic**  
 main game loop  
 fully documented
