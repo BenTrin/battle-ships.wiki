@@ -8,5 +8,8 @@ It would be nice to have the game reflect and inform the user of what difficulty
 + Local Multiplayer mode
 
 + View score while playing
+Display the game score to the user whilst the game is running.
+
++
 
 
