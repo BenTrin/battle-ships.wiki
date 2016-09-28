@@ -1,6 +1,6 @@
 **Functional Issues**
 
-1. Placing ships on the board (Appears to place them too low, relative to where you click)
+1. Placing ships on the board (Appears to place them too low, relative to where you click) [FIXED]
 
 2. Buttons to move ships when placing them
 
