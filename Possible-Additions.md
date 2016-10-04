@@ -11,3 +11,7 @@ It would be nice to have the game reflect and inform the user of what difficulty
 
 Display the game score to the user whilst the game is running.
 
+###Add back button to high score screen
+
+Add a back button to the high score screen to give players a more intuitive way to return to the main menu.
+
