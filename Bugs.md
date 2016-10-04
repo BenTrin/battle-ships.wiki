@@ -2,7 +2,7 @@
 
 1. Placing ships on the board (Appears to place them too low, relative to where you click) [FIXED]
 
-2. Buttons to move ships when placing them
+2. Buttons to move ships when placing them [FIXED]
 
 3. High score entry of name appears to not to display properly [S. Nelson 20/09/16]
 
@@ -12,5 +12,5 @@
 
 6. If proposed ship placement is invalid during ship placement phase, ship dissappears completely until next click. Instead it should just give the error message and keep ship visible in same position [J. Stanton 20/09/16]
 
-7. Once horizontal button for ship placement selected, can't select vertical button. Possibly linked to bug 1. [J. Stanton 20/09/16]
+7. Once horizontal button for ship placement selected, can't select vertical button. Possibly linked to bug 1. [J. Stanton 20/09/16] [FIXED]
 8. No Easy AI Player. Therefore only medium and hard options actually work. [J. Stanton 28/09/2016]
