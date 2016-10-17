@@ -39,52 +39,67 @@ Fully documented
 **UtilityFunctions**  
 utility methods for drawing and interacting with the mouse 
 Fully documented
+
 ### Model
 **AIHardPlayer**  
 ai for hard player
 fully documented  
+
 **AIMediumPlayer**  
 ai for medium player  
 fully documented
+
 **AIOption**  
 the different ai levels  
 fully documented
+
 **AIPlayer**  
 ai for easy player  
 fully documented
+
 **AttackResult**  
 gives the result after a shot has been made   
 fully documented
+
 **BattleShipsGame**  
 controls adding people to the game, making sure both players ships are deployed before starting. Controls each players turns and will check if a players ships are all destroyed.  
 fully documented
+
 **Direction**  
 the direction the ship can be oriented 
 fully documented 
+
 **ISeaGrid**  
 defines the read only interface of a grid and allows each player to see and attack their opponents grid 
 fully documented 
+
 **Player**  
 has its own playergrid and can see enemygrid can also check if all ships are destroyed  
 missing score and hits documentation
 **ResultOfAttack**  
 the result of an attack  
 fully documented
+
 **SeaGrid**  
 the grid upon which the ships are deployed  
 fully documented
+
 **SeaGridAdapter**  
 allows the ship tiles to change into a sea tile if they are unhit  
 fully documented 
+
 **Ship**  
 all the details of a ship  
-missing column, direction, hit and is destroyed documentation
+fully documented
+
 **ShipName**  
 the names of all ships in the game  
 fully documented
+
 **Tile**  
 title knows its location of the grid, if it is a ship and it has been shot before.  
 fully documented
+
 **TileView**  
 the values that are visable for a given tile  
 fully documented
