@@ -30,14 +30,15 @@ fully documented
 
 **HighScoreController**  
 controls displaying and collecting high score data  
-missing clear scores and text read as ascii documentation
+Fully documented
 
 **MenuController**  
 handles the drawing and user interactions from the menus in the game (main menu, game menu, settings menu)  
 Fully documented
+
 **UtilityFunctions**  
-utility methods for drawing aand interacting with the mouse 
-missing add explosions, add splash and all animation documentation
+utility methods for drawing and interacting with the mouse 
+Fully documented
 ### Model
 **AIHardPlayer**  
 ai for hard player
