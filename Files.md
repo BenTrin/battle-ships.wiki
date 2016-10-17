@@ -22,14 +22,16 @@ fully documented
 
 **GameResources**  
 loads resources so they are available when required  
-missing font, load sounds, load music, show loading screen, play swingame intro, show message, end loading screen, new resources and free resources documentation.
+fully documented
 
 **GameState**  
 controls the actions and view displayed to the player  
 fully documented
+
 **HighScoreController**  
 controls displaying and collecting high score data  
 missing clear scores and text read as ascii documentation
+
 **MenuController**  
 handles the drawing and user interactions from the menus in the game (main menu, game menu, settings menu)  
 Fully documented
